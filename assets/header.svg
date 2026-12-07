@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Betülay Durmuş, threat intelligence and security tooling in Go">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Betülay Durmuş, software developer and threat intelligence analyst">
   <defs>
     <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#1c2533"/>
@@ -20,7 +20,7 @@
     <clipPath id="frame"><rect width="1200" height="340" rx="18"/></clipPath>
     <mask id="typed">
       <rect x="60" y="170" height="40" width="0" fill="#fff">
-        <animate attributeName="width" values="0;12;24;36;48;60;72;84;96;108;120;132;144;156;168;180;192;204;216;228;240;252;264;276;288;300;312;324;336;348;360;372;384;396;408;420;432;444;456;468;480;492;504;516;528" dur="2.4s" begin="0.5s" fill="freeze" calcMode="discrete"/>
+        <animate attributeName="width" values="0;12;24;36;48;60;72;84;96;108;120;132;144;156;168;180;192;204;216;228;240;252;264;276;288;300;312;324;336;348;360;372;384;396;408;420;432;444;456;468;480" dur="2.4s" begin="0.5s" fill="freeze" calcMode="discrete"/>
       </rect>
     </mask>
   </defs>
@@ -69,9 +69,9 @@
 
     <text x="58" y="148" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="60" font-weight="700" fill="#e6edf3" letter-spacing="-1">Betülay Durmuş</text>
 
-    <text x="60" y="198" mask="url(#typed)" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="20" fill="#22d3ee" textLength="528" lengthAdjust="spacingAndGlyphs">threat intelligence · security tooling in Go</text>
+    <text x="60" y="198" mask="url(#typed)" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="20" fill="#22d3ee" textLength="480" lengthAdjust="spacingAndGlyphs">software developer · threat intelligence</text>
     <rect x="62" y="181" width="11" height="22" fill="#22d3ee">
-      <animate attributeName="x" values="62;74;86;98;110;122;134;146;158;170;182;194;206;218;230;242;254;266;278;290;302;314;326;338;350;362;374;386;398;410;422;434;446;458;470;482;494;506;518;530;542;554;566;578;590" dur="2.4s" begin="0.5s" fill="freeze" calcMode="discrete"/>
+      <animate attributeName="x" values="62;74;86;98;110;122;134;146;158;170;182;194;206;218;230;242;254;266;278;290;302;314;326;338;350;362;374;386;398;410;422;434;446;458;470;482;494;506;518;530;542" dur="2.4s" begin="0.5s" fill="freeze" calcMode="discrete"/>
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
     </rect>
 

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Betülay Durmuş, threat intelligence and security tooling in Go" width="100%">
+  <img src="assets/header.svg" alt="Betülay Durmuş, software developer and threat intelligence analyst" width="100%">
 </p>
 
 <p align="center">
@@ -7,7 +7,9 @@
   <a href="mailto:betulaydurmuss@icloud.com"><img src="https://img.shields.io/badge/betulaydurmuss@icloud.com-0d1117?style=for-the-badge&logo=icloud&logoColor=22d3ee" alt="Email"></a>
 </p>
 
-I'm a final-year computer engineering student at Zonguldak Bülent Ecevit University. I work as a CTI analyst at Yıldız CTI, where I track threat actors through OSINT, map their TTPs to MITRE ATT&CK and write the Go tools the team uses to collect data. Most of what I build sits between those two jobs: software that helps someone look at a log, a port or a phishing campaign and understand what happened.
+I'm a software developer and a final-year computer engineering student at Zonguldak Bülent Ecevit University. I write backends in Go and TypeScript, web apps on Node.js, Prisma and PostgreSQL, and cross-platform mobile apps in Flutter, and I like taking a product all the way from the first commit to production. I've built a CV builder, a phishing awareness platform, a training platform and a travel app this way.
+
+The other half of my work is security. As a CTI analyst at Yıldız CTI I track threat actors through OSINT, map their TTPs to MITRE ATT&CK and build the Go tools the team uses to collect data. That background shapes how I write software: two-factor auth, rate limits, audit logs and tenant isolation go in from day one, not after launch.
 
 <br>
 
