@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Betülay Durmuş, threat intelligence and security tooling in Go">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1c2533"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#0a0e14"/>
+      <stop offset="0.6" stop-color="#0a0e14" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#0a0e14" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scan" x1="0" x2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="340" rx="18"/></clipPath>
+    <mask id="typed">
+      <rect x="60" y="170" height="40" width="0" fill="#fff">
+        <animate attributeName="width" values="0;12;24;36;48;60;72;84;96;108;120;132;144;156;168;180;192;204;216;228;240;252;264;276;288;300;312;324;336;348;360;372;384;396;408;420;432;444;456;468;480;492;504;516;528" dur="2.4s" begin="0.5s" fill="freeze" calcMode="discrete"/>
+      </rect>
+    </mask>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="#0a0e14"/>
+    <rect width="1200" height="340" fill="url(#dots)"/>
+
+    <g transform="translate(980 170)">
+      <circle r="160" fill="url(#glow)"/>
+      <g fill="none" stroke="#22d3ee" stroke-opacity="0.22">
+        <circle r="42"/><circle r="84"/><circle r="126"/>
+        <path d="M-132 0H132M0 -132V132"/>
+      </g>
+      <g>
+        <path d="M0 0L126 0A126 126 0 0 0 87.5 -90.6Z" fill="#22d3ee" fill-opacity="0.05"/>
+        <path d="M0 0L126 0A126 126 0 0 0 109.1 -63Z" fill="#22d3ee" fill-opacity="0.08"/>
+        <path d="M0 0L126 0A126 126 0 0 0 124.1 -21.9Z" fill="#22d3ee" fill-opacity="0.14"/>
+        <path d="M0 0L126 0" stroke="#22d3ee" stroke-width="1.5"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite"/>
+      </g>
+      <g font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="11" fill="#22d3ee">
+        <g opacity="0">
+          <circle cx="53.6" cy="45" r="4"/><text x="62" y="58">22/ssh</text>
+          <animate attributeName="opacity" values="1;0.15;0" keyTimes="0;0.7;1" dur="4s" begin="0.44s" repeatCount="indefinite"/>
+        </g>
+        <g opacity="0" fill="#f85149">
+          <circle cx="-86.6" cy="50" r="4"/><text x="-120" y="70">6379 open</text>
+          <animate attributeName="opacity" values="1;0.15;0" keyTimes="0;0.7;1" dur="4s" begin="1.67s" repeatCount="indefinite"/>
+        </g>
+        <g opacity="0" fill="#39ff9f">
+          <circle cx="-35.4" cy="-42.1" r="4"/><text x="-96" y="-50">beacon 60s</text>
+          <animate attributeName="opacity" values="1;0.15;0" keyTimes="0;0.7;1" dur="4s" begin="2.56s" repeatCount="indefinite"/>
+        </g>
+        <g opacity="0" fill="#e8b04a">
+          <circle cx="67.5" cy="-80.4" r="4"/><text x="76" y="-84">T1110</text>
+          <animate attributeName="opacity" values="1;0.15;0" keyTimes="0;0.7;1" dur="4s" begin="3.44s" repeatCount="indefinite"/>
+        </g>
+      </g>
+      <circle r="3" fill="#22d3ee"/>
+    </g>
+
+    <rect width="780" height="340" fill="url(#fade)"/>
+
+    <text x="60" y="80" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="15" fill="#6e7b8b">betulaydurmuss@github<tspan fill="#3d4654">:</tspan><tspan fill="#22d3ee">~</tspan><tspan fill="#3d4654">$</tspan> whoami</text>
+
+    <text x="58" y="148" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="60" font-weight="700" fill="#e6edf3" letter-spacing="-1">Betülay Durmuş</text>
+
+    <text x="60" y="198" mask="url(#typed)" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="20" fill="#22d3ee" textLength="528" lengthAdjust="spacingAndGlyphs">threat intelligence · security tooling in Go</text>
+    <rect x="62" y="181" width="11" height="22" fill="#22d3ee">
+      <animate attributeName="x" values="62;74;86;98;110;122;134;146;158;170;182;194;206;218;230;242;254;266;278;290;302;314;326;338;350;362;374;386;398;410;422;434;446;458;470;482;494;506;518;530;542;554;566;578;590" dur="2.4s" begin="0.5s" fill="freeze" calcMode="discrete"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+
+    <g font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13" fill="#adbac7">
+      <g transform="translate(60 238)">
+        <rect width="186" height="32" rx="16" fill="#0f1620" stroke="#22303f"/>
+        <circle cx="14" cy="16" r="4" fill="#39ff9f">
+          <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+        </circle>
+        <text x="26" y="21" textLength="148" lengthAdjust="spacingAndGlyphs">Yıldız CTI / analyst</text>
+      </g>
+      <g transform="translate(258 238)">
+        <rect width="253" height="32" rx="16" fill="#0f1620" stroke="#22303f"/>
+        <circle cx="14" cy="16" r="4" fill="#60a5fa"/>
+        <text x="26" y="21" textLength="215" lengthAdjust="spacingAndGlyphs">Kobizon PDM / software intern</text>
+      </g>
+      <g transform="translate(523 238)">
+        <rect width="164" height="32" rx="16" fill="#0f1620" stroke="#22303f"/>
+        <circle cx="14" cy="16" r="4" fill="#e8b04a"/>
+        <text x="26" y="21" textLength="126" lengthAdjust="spacingAndGlyphs">Zonguldak · Bursa</text>
+      </g>
+    </g>
+
+    <rect y="337" width="1200" height="3" fill="#111a24"/>
+    <rect y="337" width="260" height="3" fill="url(#scan)">
+      <animate attributeName="x" values="-260;1200" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="18" fill="none" stroke="#1f2a37"/>
+</svg>

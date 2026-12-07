@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" role="img" aria-label="beaconhunt">
+  <defs>
+    <clipPath id="c"><rect width="480" height="220" rx="14"/></clipPath>
+    <radialGradient id="g"><stop offset="0" stop-color="#39ff9f" stop-opacity="0.16"/><stop offset="1" stop-color="#39ff9f" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="480" height="220" fill="#0d1117"/>
+    <circle cx="400" cy="110" r="95" fill="url(#g)"/>
+    <rect width="480" height="3" fill="#39ff9f"/>
+    <text x="24" y="38" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" fill="#6e7b8b">go · zeek + squid logs</text>
+    <text x="23" y="76" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#39ff9f">beaconhunt</text>
+    <g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="14" fill="#c9d1d9">
+      <text x="24" y="108">Finds C2 beacons by scoring how</text>
+      <text x="24" y="128">machine-regular outbound traffic is,</text>
+      <text x="24" y="148">jitter included.</text>
+    </g>
+    <text x="24" y="194" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="11.5" fill="#6e7b8b">robust statistics · allowlist · oscilloscope panel</text>
+
+    <defs><clipPath id="scope"><rect x="335" y="60" width="130" height="100" rx="6"/></clipPath></defs>
+    <rect x="335" y="60" width="130" height="100" rx="6" fill="#07140d" stroke="#39ff9f" stroke-opacity="0.35"/>
+    <g stroke="#39ff9f" stroke-opacity="0.1"><path d="M335 85H465M335 110H465M335 135H465M361 60V160M387 60V160M413 60V160M439 60V160"/></g>
+    <g clip-path="url(#scope)">
+      <path fill="none" stroke="#39ff9f" stroke-width="2" stroke-linejoin="round" d="M335 125H345L349 125L352 82L356 136L359 125H371L375 125L378 82L382 136L385 125H397L401 125L404 82L408 136L411 125H423L427 125L430 82L434 136L437 125H449L453 125L456 82L460 136L463 125H475L479 125L482 82L486 136L489 125H501L505 125L508 82L512 136L515 125H527L531 125L534 82L538 136L541 125H553L557 125L560 82L564 136L567 125H579L583 125L586 82L590 136L593 125H605">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-130 0" dur="2.6s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <text x="400" y="178" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10" fill="#39ff9f">score 0.94 · T1071</text>
+  </g>
+  <rect x="0.5" y="0.5" width="479" height="219" rx="14" fill="none" stroke="#21262d"/>
+</svg>

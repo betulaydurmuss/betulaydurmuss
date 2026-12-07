@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" role="img" aria-label="sealfs">
+  <defs>
+    <clipPath id="c"><rect width="480" height="220" rx="14"/></clipPath>
+    <radialGradient id="g"><stop offset="0" stop-color="#e8b04a" stop-opacity="0.16"/><stop offset="1" stop-color="#e8b04a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="480" height="220" fill="#0d1117"/>
+    <circle cx="400" cy="110" r="95" fill="url(#g)"/>
+    <rect width="480" height="3" fill="#e8b04a"/>
+    <text x="24" y="38" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" fill="#6e7b8b">go · stdlib only · hash-chained</text>
+    <text x="23" y="76" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#e8b04a">sealfs</text>
+    <g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="14" fill="#c9d1d9">
+      <text x="24" y="108">File integrity monitoring that grades</text>
+      <text x="24" y="128">changes by intent and seals them into</text>
+      <text x="24" y="148">a tamper-evident, signed journal.</text>
+    </g>
+    <text x="24" y="194" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="11.5" fill="#6e7b8b">sha-256 baseline · hmac · sealfs verify</text>
+
+      <path d="M400 70V82M400 106V118M400 142V154" stroke="#e8b04a" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="3 3"/>
+      <g transform="translate(370 46)"><rect width="60" height="24" rx="5" fill="#e8b04a" fill-opacity="0.08" stroke="#e8b04a" stroke-opacity="0.5"><animate attributeName="fill-opacity" values="0.08;0.55;0.08;0.08" keyTimes="0;0.1;0.3;1" dur="4s" begin="0s" repeatCount="indefinite"/></rect><text x="30" y="16" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10" fill="#e8b04a">1d2a53f8</text></g>
+      <g transform="translate(370 82)"><rect width="60" height="24" rx="5" fill="#e8b04a" fill-opacity="0.08" stroke="#e8b04a" stroke-opacity="0.5"><animate attributeName="fill-opacity" values="0.08;0.55;0.08;0.08" keyTimes="0;0.1;0.3;1" dur="4s" begin="0.5s" repeatCount="indefinite"/></rect><text x="30" y="16" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10" fill="#e8b04a">9c0e71b4</text></g>
+      <g transform="translate(370 118)"><rect width="60" height="24" rx="5" fill="#e8b04a" fill-opacity="0.08" stroke="#e8b04a" stroke-opacity="0.5"><animate attributeName="fill-opacity" values="0.08;0.55;0.08;0.08" keyTimes="0;0.1;0.3;1" dur="4s" begin="1s" repeatCount="indefinite"/></rect><text x="30" y="16" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10" fill="#e8b04a">4f6aa2d0</text></g>
+      <g transform="translate(370 154)"><rect width="60" height="24" rx="5" fill="#e8b04a" fill-opacity="0.08" stroke="#e8b04a" stroke-opacity="0.5"><animate attributeName="fill-opacity" values="0.08;0.55;0.08;0.08" keyTimes="0;0.1;0.3;1" dur="4s" begin="1.5s" repeatCount="indefinite"/></rect><text x="30" y="16" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10" fill="#e8b04a">e83b5c19</text></g>
+  </g>
+  <rect x="0.5" y="0.5" width="479" height="219" rx="14" fill="none" stroke="#21262d"/>
+</svg>
