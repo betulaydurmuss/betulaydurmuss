@@ -11,11 +11,7 @@ I'm a final-year computer engineering student at Zonguldak Bülent Ecevit Univer
 
 <br>
 
-## Kobizon PDM
-
-**Software Development Intern** · Oct 2026 – present · Zonguldak
-
-At Kobizon I build security products and the tools around them, from the first commit to deployment. Three of them are full platforms written in TypeScript; four are detection tools written in Go with no third-party dependencies, each with a CLI, a live web panel and findings mapped to ATT&CK.
+## Featured projects
 
 <p align="center">
   <img src="assets/cards/bluenib.svg" alt="bluenib: CV and portfolio builder" width="99%">
@@ -46,19 +42,15 @@ At Kobizon I build security products and the tools around them, from the first c
 | **Software Development Intern** | Deepreo Siber Güvenlik | Dec 2025 – Jul 2026 |
 | **Student**, penetration testing, reverse engineering, CTI | Siber Vatan | Oct 2024 – present |
 
-<details>
-<summary><b>What I did in each role</b></summary>
-<br>
-
 **Yıldız CTI.** Research threat actors, attack vectors and new campaigns with OSINT, map attacker TTPs to ATT&CK and analyse IOCs for intelligence reports. I also write the team's collection tooling in Go: Tor-based scrapers, a dark web monitoring panel that scores findings by severity and a Google dork automation tool. They replaced checking sources one by one by hand.
+
+**Kobizon PDM.** Built seven security products here, each one from the first commit to deployment. Three are full platforms in TypeScript: **bluenib**, a CV and portfolio builder with fifteen templates, ATS-readable PDFs and an ATS check; [Baitward](https://github.com/betulaydurmuss/Baitward), authorized phishing simulation and awareness training; and **Lumio**, a compliance training platform with signed certificates. The other four are detection tools in Go with no third-party dependencies, each with a CLI, a live web panel and findings mapped to ATT&CK: [portscope](https://github.com/betulaydurmuss/portscope), [sealfs](https://github.com/betulaydurmuss/sealfs), [beaconhunt](https://github.com/betulaydurmuss/beaconhunt) and [authtrail](https://github.com/betulaydurmuss/authtrail).
 
 **Microsoft.** Built [evtx-triage](https://github.com/betulaydurmuss/evtx-triage) as the program's capstone: a fully local triage assistant for Windows event logs. It parses Hayabusa output, builds a timeline, enriches events and writes short summaries that cite the log lines they rest on. The language and embedding models run on-device through Foundry Local, so log data never leaves the analyst's machine.
 
 **Ulutek Teknopark.** Shipped Flutter features in a Scrum team: client-side auth with tokens kept in secure storage, sorting controls, a local search history, a settings module and pricing validation. GetX, Dio, unit and widget tests.
 
 **Deepreo.** Sole developer of Milo Travel, a trip planning app. Flutter client on Clean Architecture with Firebase, deep links and forced updates; Go backend as a modular monolith with PostgreSQL, JWT and a documented REST contract.
-
-</details>
 
 <br>
 
